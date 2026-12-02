@@ -6,7 +6,7 @@ Version:	1.53.1
 Release:	1
 License:	GPLv2+
 Group:		Emulators
-Url:		https://0ldsk00l.ca/nestopia.html
+Url:		http://0ldsk00l.ca/nestopia/
 Source0:	https://github.com/0ldsk00l/nestopia/archive/refs/tags/%{version}.tar.gz
 
 BuildRequires:	libtool-base
